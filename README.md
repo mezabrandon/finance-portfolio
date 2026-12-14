@@ -6,4 +6,4 @@ UIC Finance student graduating May 2027. My projects cover financial modeling, r
 
 ## Finance Presentations
 
-[View my finance presentations](presentations/README.md)
+[View my finance presentations](GitHub_Presentations_Brandon_Meza/presentations/README.md)
