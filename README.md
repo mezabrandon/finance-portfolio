@@ -4,6 +4,6 @@ Finance and FP&amp;A projects by Brandon Meza, UIC Finance ’27
 
 UIC Finance student graduating May 2027. My projects cover financial modeling, revenue analysis, and equity valuation.
 
-## Featured Projects
+## Finance Presentations
 
-- [AMC vs. Cinemark Revenue Bridge](./amc-cinemark-revenue-bridge/) — Measured how attendance and spending per guest affected U.S. theater revenue growth.
+[View my finance presentations](presentations/README.md)
